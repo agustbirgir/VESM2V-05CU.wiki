@@ -1,3 +1,3 @@
 # Hér eru öll verkefnin geymd
 
-* [Verkefni_2]()
+* [Verkefni_2_Dæmi1](https://github.com/agustbirgir/VESM2V-05CU/wiki/LED)

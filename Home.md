@@ -2,5 +2,5 @@
 
 ## [Verkefni 2](https://github.com/agustbirgir/VESM2V-05CU/wiki/Verkefni2)
 
-## [Verkefni 3]()
+## [Verkefni 3](https://github.com/agustbirgir/VESM2V-05CU/wiki/Verkefni3)
 

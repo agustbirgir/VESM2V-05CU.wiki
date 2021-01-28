@@ -24,9 +24,15 @@ kóðinn af bæði rpi og arduino er fyrir neðan
 
 ---
 
+---
+
 ### 3.8. SPI
 1. Hvað er SPI? Hverjir eru helstu kostir og ókostir? ```Svar= SPI(eða Serial Peripheral Interface) er fyrir stutta samskiptum fyrir master og slave. Helstu kostir fyrir það er að þu getur haft nokkra slaves og bara 1 master og það notar push-pull fyrir master and slave. Helstu okostir eru að master mun ekki vita ef einn slave er ekki á staðnum```
  2. Hvenær er betra að nota SPI fremur en Serial Ports (TX og RX) ```Svar = ef þu ætlar að nota master og slave mjög lengi og villt að allt gerist sneggra þá myndi ég nota SPI```
  3. Hver er helsti munurinn á SPI og I2C og hvenær myndir þú frekar nota SPI ```Svar=SPI er betri þegar það kemur að long term use en ég mundi helst nota I2C bara afþvi eg veit hvernig það er```
+
+---
+### 3.9 Þráðlaus samskipti tveggja Arduino Uno með notkun nRF24L01.
+
 
 ---

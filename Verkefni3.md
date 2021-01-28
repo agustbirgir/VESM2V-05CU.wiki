@@ -9,10 +9,11 @@
   
 ---
 
-### 3.4 Bluetooth tenging, RPi til snjallsíma
+### 3.2 Serial tenging, Arduino til RPi
 
 
 
+[myndband](https://youtu.be/6DjERqTQr0w)
 ---
 
 ### 3.8. SPI

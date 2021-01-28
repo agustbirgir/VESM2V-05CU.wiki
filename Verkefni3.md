@@ -18,7 +18,9 @@ kóðinn af bæði rpi og arduino er fyrir neðan
 ---
 ### 3.3 Serial tenging, RPi til Arduino
 kóðinn af bæði rpi og arduino er fyrir neðan
-[CODE]()
+[CODE](https://github.com/agustbirgir/VESM2V-05CU/wiki/3.3-Serial-tenging,-RPi-til-Arduino)
+
+[Myndband]()
 
 ---
 

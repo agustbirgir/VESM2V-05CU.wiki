@@ -16,6 +16,11 @@ kóðinn af bæði rpi og arduino er fyrir neðan
 
 [myndband](https://youtu.be/6DjERqTQr0w)
 ---
+### 3.3 Serial tenging, RPi til Arduino
+kóðinn af bæði rpi og arduino er fyrir neðan
+[CODE]()
+
+---
 
 ### 3.8. SPI
 1. Hvað er SPI? Hverjir eru helstu kostir og ókostir? ```Svar= SPI(eða Serial Peripheral Interface) er fyrir stutta samskiptum fyrir master og slave. Helstu kostir fyrir það er að þu getur haft nokkra slaves og bara 1 master og það notar push-pull fyrir master and slave. Helstu okostir eru að master mun ekki vita ef einn slave er ekki á staðnum```

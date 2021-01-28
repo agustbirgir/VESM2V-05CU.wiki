@@ -11,7 +11,8 @@
 
 ### 3.2 Serial tenging, Arduino til RPi
 
-
+kóðinn af bæði rpi og arduino er fyrir neðan
+[kóðinn](https://github.com/agustbirgir/VESM2V-05CU/wiki/3.2-arduino-til-rpi)
 
 [myndband](https://youtu.be/6DjERqTQr0w)
 ---

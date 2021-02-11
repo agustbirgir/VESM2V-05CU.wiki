@@ -32,8 +32,8 @@ kóðinn af bæði rpi og arduino er fyrir neðan
 ---
 ### Auka verkefni
 #### 1. SPI
-   1. Hvað er átt við með samstilltum (e. synchronous) samskiptastaðli?
-   1. Hvað er master-slave samband, útskýrðu útfrá; MISO, MOSI, SCLK og CS/SS? 
+   1. Hvað er átt við með samstilltum (e. synchronous) samskiptastaðli? Svar = **þetta þýðir að transmitter og reciever þurfa að vera á sama tíma eða space til þess að þeir munu virka**
+   1. Hvað er master-slave samband, útskýrðu útfrá; MISO, MOSI, SCLK og CS/SS? Svar = ****
    1. Hverjir eru helstu kostir og ókostir við SPI?
 
 ---

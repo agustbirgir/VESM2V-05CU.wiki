@@ -31,7 +31,10 @@ kóðinn af bæði rpi og arduino er fyrir neðan
  3. Hver er helsti munurinn á SPI og I2C og hvenær myndir þú frekar nota SPI ```Svar=SPI er betri þegar það kemur að long term use en ég mundi helst nota I2C bara afþvi eg veit hvernig það er```
 ---
 ### Auka verkefni
-
+#### 1. SPI
+   1. Hvað er átt við með samstilltum (e. synchronous) samskiptastaðli?
+   1. Hvað er master-slave samband, útskýrðu útfrá; MISO, MOSI, SCLK og CS/SS? 
+   1. Hverjir eru helstu kostir og ókostir við SPI?
 
 ---
 ### 3.9 Þráðlaus samskipti tveggja Arduino Uno með notkun nRF24L01.

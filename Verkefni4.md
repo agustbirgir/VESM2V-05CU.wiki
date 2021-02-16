@@ -9,8 +9,8 @@
 ---
 ---
 ## 4.2 Digital output
-[Code]()
+[Code](https://github.com/agustbirgir/VESM2V-05CU/wiki/4.2-Digital-OUT)
 
-[Video]()
+[Video](https://youtu.be/6LR8qOA9-p0)
 
 ---

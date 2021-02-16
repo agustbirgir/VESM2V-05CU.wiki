@@ -4,4 +4,4 @@
 
 ## [Verkefni 3](https://github.com/agustbirgir/VESM2V-05CU/wiki/Verkefni3)
 
-## [Verkefni 4]()
+## [Verkefni 4](https://github.com/agustbirgir/VESM2V-05CU/wiki/Verkefni4)

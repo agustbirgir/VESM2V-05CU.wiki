@@ -7,3 +7,9 @@
 [video](https://youtu.be/3wrkj4dOObs)
 
 ---
+---
+## 4.2 Digital output
+[Code]()
+
+[Video]()
+---

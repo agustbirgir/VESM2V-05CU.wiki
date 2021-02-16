@@ -2,7 +2,7 @@
 
 ---
 ## 4.1 Digital Input
-[Code]()
+[Code](https://github.com/agustbirgir/VESM2V-05CU/wiki/4.1-Digital-input)
 
 [video]()
 

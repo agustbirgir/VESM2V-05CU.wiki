@@ -10,4 +10,4 @@
 
 ## [loka myndband](https://youtu.be/rMs_L5J5nK0)
 
-## [loka Code]()
+## [loka Code](https://github.com/agustbirgir/VESM2V-05CU/wiki/loka-Code)

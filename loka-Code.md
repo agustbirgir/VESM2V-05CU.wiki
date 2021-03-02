@@ -1,4 +1,4 @@
-#arduino
+# Arduino
 ```c++
 #include "Adafruit_seesaw.h"
 

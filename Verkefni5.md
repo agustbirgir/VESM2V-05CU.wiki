@@ -1,4 +1,4 @@
-# LOkaVerkefni
+# LokaVerkefni
 
 ### 23.Feb = byrjaði að hugsa hvernig ég ætti að gera allt 
 

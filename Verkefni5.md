@@ -8,6 +8,6 @@
 
 ### 3.mars = ég náði að tengja rpi og arduino til adafruit og setti allt þar þannig það lítur frekar flott 
 
-## [loka myndband]()
+## [loka myndband](https://youtu.be/rMs_L5J5nK0)
 
 ## [loka Code]()
